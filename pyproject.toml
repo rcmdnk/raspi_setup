@@ -5,7 +5,7 @@ description = "Setup script for Raspberry pi, including scripts, configurations,
 authors = [
     { name = "rcmdnk", email = "rcmdnk@gmail.com" }
 ]
-requires-python = ">=3.9.0"
+requires-python = ">=3.10"
 dependencies = [
     "mh-z19>=3.1.6",
     "psutil>=6.1.1",
